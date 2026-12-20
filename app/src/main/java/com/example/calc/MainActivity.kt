@@ -235,19 +235,19 @@ private fun Keypad(p: Palette, vm: CalcState, modifier: Modifier) {
             TextKey("AC", p.fn, vm::clear, 20.sp)
             IconKey(R.drawable.ic_plusminus, "Сменить знак", p.fn, vm::negate)
             IconKey(R.drawable.ic_percent, "Процент", p.fn, vm::percent)
-            IconKey(R.drawable.ic_divide, "Разделить", p.op) { vm.op('÷') }
+            IconKey(R.drawable.ic_divide, "Разделить", p.op, onClick = { vm.op('÷') })
         }
         KeyRow {
             Digit('7', p, vm); Digit('8', p, vm); Digit('9', p, vm)
-            IconKey(R.drawable.ic_multiply, "Умножить", p.op) { vm.op('×') }
+            IconKey(R.drawable.ic_multiply, "Умножить", p.op, onClick = { vm.op('×') })
         }
         KeyRow {
             Digit('4', p, vm); Digit('5', p, vm); Digit('6', p, vm)
-            IconKey(R.drawable.ic_minus, "Вычесть", p.op) { vm.op('−') }
+            IconKey(R.drawable.ic_minus, "Вычесть", p.op, onClick = { vm.op('−') })
         }
         KeyRow {
             Digit('1', p, vm); Digit('2', p, vm); Digit('3', p, vm)
-            IconKey(R.drawable.ic_plus, "Сложить", p.op) { vm.op('+') }
+            IconKey(R.drawable.ic_plus, "Сложить", p.op, onClick = { vm.op('+') })
         }
         KeyRow {
             Digit('0', p, vm)
